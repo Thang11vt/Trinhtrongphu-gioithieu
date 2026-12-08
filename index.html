@@ -1,0 +1,691 @@
+
+
+<!DOCTYPE html>
+
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trình Trọng Phúc | Personal Space</title>
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    background: #080d19;
+
+    color: #eaf2ff;
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+}
+
+:root {
+
+    --blue: #00d9ff;
+
+    --purple: #8b5cf6;
+
+    --panel: #111b30;
+
+}
+
+nav {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background: #080d19;
+
+    border-bottom: 1px solid #24314b;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 10;
+
+}
+
+.logo {
+
+    color: var(--blue);
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+nav a {
+
+    color: #dce7f7;
+
+    text-decoration: none;
+
+    margin-left: 25px;
+
+    font-size: 14px;
+
+}
+
+nav a:hover {
+
+    color: var(--blue);
+
+}
+
+.hero {
+
+    min-height: 510px;
+
+    padding: 90px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    background:
+
+    radial-gradient(circle at 80% 40%, #193d73 0%, transparent 35%),
+
+    linear-gradient(120deg, #080d19, #111b30);
+
+}
+
+.hero-content {
+
+    max-width: 650px;
+
+}
+
+.tag {
+
+    color: var(--blue);
+
+    letter-spacing: 4px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(38px, 7vw, 70px);
+
+    line-height: 1.15;
+
+    margin: 20px 0;
+
+}
+
+.hero h1 span {
+
+    color: var(--blue);
+
+    text-shadow: 0 0 20px #00d9ff55;
+
+}
+
+.hero p {
+
+    color: #aab9d0;
+
+    font-size: 17px;
+
+    max-width: 550px;
+
+}
+
+.hero-btn {
+
+    display: inline-block;
+
+    margin-top: 28px;
+
+    padding: 13px 25px;
+
+    background: var(--blue);
+
+    color: #07111e;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    box-shadow: 0 0 20px #00d9ff55;
+
+}
+
+.container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 65px 22px;
+
+}
+
+.section-label {
+
+    color: var(--blue);
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 10px;
+
+}
+
+h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 25px;
+
+}
+
+.about {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 35px;
+
+    align-items: center;
+
+}
+
+.about-box {
+
+    background: var(--panel);
+
+    border: 1px solid #263957;
+
+    border-radius: 12px;
+
+    padding: 30px;
+
+}
+
+.about-box p {
+
+    color: #b8c6da;
+
+    margin: 10px 0;
+
+}
+
+.about-box strong {
+
+    color: var(--blue);
+
+}
+
+.about-art {
+
+    min-height: 260px;
+
+    background:
+
+    linear-gradient(140deg, #173e70aa, #4b2387aa),
+
+    url("https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900")
+
+    center/cover;
+
+    border-radius: 12px;
+
+    border: 1px solid #38517b;
+
+}
+
+.hobbies {
+
+    background: #0c1425;
+
+}
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 22px;
+
+}
+
+.card {
+
+    background: #111b30;
+
+    border: 1px solid #253957;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: .3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: var(--blue);
+
+    box-shadow: 0 8px 30px #00d9ff22;
+
+}
+
+.card img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+}
+
+.card-content {
+
+    padding: 20px;
+
+}
+
+.card h3 {
+
+    color: var(--blue);
+
+    margin-bottom: 10px;
+
+}
+
+.card p {
+
+    color: #aab9d0;
+
+    font-size: 14px;
+
+}
+
+.goal {
+
+    border-left: 4px solid var(--blue);
+
+    background: var(--panel);
+
+    padding: 30px;
+
+    border-radius: 5px 12px 12px 5px;
+
+}
+
+.goal p {
+
+    color: #b8c6da;
+
+}
+
+.socials {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+}
+
+.socials a {
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #172641;
+
+    border: 1px solid #334b70;
+
+    padding: 15px 28px;
+
+    border-radius: 7px;
+
+    transition: .3s;
+
+}
+
+.socials a:hover {
+
+    color: var(--blue);
+
+    border-color: var(--blue);
+
+    box-shadow: 0 0 15px #00d9ff33;
+
+}
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    background: #050914;
+
+    color: #8293ad;
+
+    border-top: 1px solid #263957;
+
+}
+
+footer span {
+
+    color: var(--blue);
+
+}
+
+@media(max-width: 650px) {
+
+    nav {
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+    nav a {
+
+        margin: 0 7px;
+
+        font-size: 12px;
+
+    }
+
+    .about {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .hero {
+
+        padding: 70px 7%;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">PHUC.DEV</div>
+
+    <div>
+
+        <a href="#about">Giới thiệu</a>
+
+        <a href="#hobbies">Sở thích</a>
+
+        <a href="#goal">Mục tiêu</a>
+
+        <a href="#contact">Liên hệ</a>
+
+    </div>
+
+</nav>
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">WELCOME TO MY SPACE</div>
+
+        <h1>HELLO,<br> I'M <span>TRỌNG PHÚC</span></h1>
+
+        <p>
+
+            Một chút cá tính, một chút đam mê và luôn
+
+            sẵn sàng khám phá những điều mới mẻ.
+
+            Chào mừng bạn đến với thế giới của tôi!
+
+        </p>
+
+        <a class="hero-btn" href="#about">KHÁM PHÁ NGAY ↘</a>
+
+    </div>
+
+</header>
+
+<section class="container" id="about">
+
+    <div class="section-label">01 / ABOUT ME</div>
+
+    <h2>Thông tin cá nhân</h2>
+
+    <div class="about">
+
+        <div class="about-box">
+
+            <p>Xin chào! Tôi là</p>
+
+            <h2><strong>Trình Trọng Phúc</strong></h2>
+
+            <p>🎓 Học sinh lớp 12A4</p>
+
+            <p>🌟 Yêu thích trải nghiệm và khám phá</p>
+
+            <p>🚀 Luôn cố gắng phát triển bản thân</p>
+
+            <p>
+
+                Tôi tin rằng mỗi ngày đều là một cơ hội
+
+                để học hỏi, trưởng thành và tiến gần hơn
+
+                đến những mục tiêu của mình.
+
+            </p>
+
+        </div>
+
+        <div class="about-art"></div>
+
+    </div>
+
+</section>
+
+<section class="hobbies" id="hobbies">
+
+    <div class="container">
+
+        <div class="section-label">02 / MY INTERESTS</div>
+
+        <h2>Những điều tôi yêu thích</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=800"
+
+                     alt="Sân bóng đá">
+
+                <div class="card-content">
+
+                    <h3>⚽ Football</h3>
+
+                    <p>
+
+                        Bóng đá là niềm đam mê của tôi.
+
+                        Tôi thích cảm giác thi đấu, phối hợp
+
+                        cùng đồng đội và chinh phục thử thách.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800"
+
+                     alt="Không gian gaming">
+
+                <div class="card-content">
+
+                    <h3>🎮 Gaming</h3>
+
+                    <p>
+
+                        Chơi game giúp tôi thư giãn,
+
+                        giải trí và có những khoảng thời gian
+
+                        thú vị sau giờ học.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800"
+
+                     alt="Làm việc nhóm">
+
+                <div class="card-content">
+
+                    <h3>💻 Working</h3>
+
+                    <p>
+
+                        Tôi thích làm việc, học hỏi những
+
+                        kỹ năng mới, tích lũy kinh nghiệm
+
+                        và thử sức với những điều thú vị.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container" id="goal">
+
+    <div class="section-label">03 / MY FUTURE</div>
+
+    <h2>Mục tiêu tương lai</h2>
+
+    <div class="goal">
+
+        <h3>🔥 NEVER STOP GROWING</h3>
+
+        <p>
+
+            Không ngừng nỗ lực trong học tập và cuộc sống.
+
+            Rèn luyện sự tự tin, tinh thần trách nhiệm,
+
+            khả năng làm việc và luôn sẵn sàng đón nhận
+
+            những cơ hội mới.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section class="container" id="contact">
+
+    <div class="section-label">04 / CONNECT WITH ME</div>
+
+    <h2>Kết nối với tôi</h2>
+
+    <div class="socials">
+
+        <a href="https://www.facebook.com/trinh.trong.phuc.355092?mibextid=wwXIfr&rdid=BPgV5IzleNVlGHab&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Daak1Wtb8%2F%3Fmibextid%3DwwXIfr"
+
+           target="_blank">📘 Facebook ↗</a>
+
+        <a href="https://www.tiktok.com/@phucthoi_559"
+
+           target="_blank">🎵 TikTok ↗</a>
+
+        <a href="https://zaloapp.com/qr/p/ukarp7l7hjkv?src=qr"
+
+           target="_blank">💬 Zalo ↗</a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>DESIGNED FOR <span>TRÌNH TRỌNG PHÚC</span></p>
+
+    <p>CLASS 12A4 | © 2026</p>
+
+    <p>Thank you for visiting my website!</p>
+
+</footer>
+
+</body>
+
+</html>
